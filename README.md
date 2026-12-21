@@ -1,5 +1,5 @@
 <p align="center">
-<img width="1024" height="1024" alt="logo_mod" src="https://github.com/user-attachments/assets/cd65635d-073c-4aa9-bbb9-4fd039976058" />
+<img width="300" height="300" alt="logo_mod" src="https://github.com/user-attachments/assets/cd65635d-073c-4aa9-bbb9-4fd039976058" />
 </p>
 
 <h1 align="center">🚨 ACE Police Chase Mod (Assetto Corsa EVO Free Roam) 🚨</h1>
