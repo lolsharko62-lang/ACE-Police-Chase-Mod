@@ -7,6 +7,11 @@
 
 ## 🇫🇷 Français
 
+### Le concept
+Transformez vos sessions **Free Roam** sur Assetto Corsa EVO en véritables **courses-poursuites multijoueur** entre amis :
+- **Civils :** roulez librement, mais attention aux excès de vitesse qui déclenchent un avis de recherche (`WANTED`). Si la police vous repère, semez-la jusqu'à la fin du chrono pour vous échapper.
+- **Police :** traquez les joueurs recherchés grâce au radar de proximité et aux sirènes, restez au contact à faible vitesse pour remplir la barre d'arrestation et interceptez le suspect (qui bascule alors dans le camp Police ou inversement selon le mode).
+
 ### Fonctionnalités
 - Overlay HUD léger avec création ou sélection d'un salon actif et isolation des groupes par nom de salon
 - Radar de proximité affichant les distances et vitesses (mise en avant de la cible recherchée la plus proche)
@@ -24,12 +29,18 @@ Téléchargez la dernière version (`.exe` + guides joueur FR/EN) depuis la page
 4. Lancez Assetto Corsa EVO, rejoignez le serveur Free Roam et entrez en piste.
 
 ### Notes
-- Serveur relais : hébergé sur un VPS DigitalOcean (aucune ouverture de port requise chez les joueurs).
-- Windows SmartScreen peut afficher un avertissement car l'exécutable n'est pas signé ; consultez le guide PDF inclus (`FR` / `EN`) pour plus de détails.
+- **100 % indépendant du jeu :** aucune modification ni copie de fichier dans le dossier d'Assetto Corsa EVO n'est nécessaire — il suffit de lancer l'exécutable.
+- **Serveur relais :** hébergé sur un VPS DigitalOcean (aucune ouverture de port requise chez les joueurs).
+- **Windows SmartScreen :** peut afficher un avertissement car l'exécutable n'est pas signé ; consultez le guide PDF inclus (`FR` / `EN`) pour plus de détails.
 
 ---
 
 ## 🇬🇧 English
+
+### Concept
+Turn your **Assetto Corsa EVO Free Roam** sessions into intense **multiplayer police pursuits** with friends:
+- **Civilians:** cruise freely, but watch your speed — speeding triggers a `WANTED` status. Once spotted by the police, outrun them until the pursuit timer runs out to escape.
+- **Police:** hunt down wanted players using the proximity radar and sirens, stay close at low speed to fill the arrest bar, and bust the suspect (triggering a `CIVIL` / `POLICE` role swap).
 
 ### Features
 - Live HUD overlay with room creation / joining and group isolation by room name
@@ -48,8 +59,9 @@ Get the latest build (`.exe` + FR/EN player guides) from the **Releases** page:
 4. Launch Assetto Corsa EVO, join the Free Roam server, and drive onto the track.
 
 ### Notes
-- Relay server: hosted on a DigitalOcean VPS (no local port forwarding required for players).
-- Windows SmartScreen may warn on an unsigned executable; check the included PDF guide (`FR` / `EN`) for details.
+- **100% standalone:** no files need to be copied or modified inside Assetto Corsa EVO's game folder — just run the executable.
+- **Relay server:** hosted on a DigitalOcean VPS (no local port forwarding required for players).
+- **Windows SmartScreen:** may warn on an unsigned executable; check the included PDF guide (`FR` / `EN`) for details.
 
 ---
 
