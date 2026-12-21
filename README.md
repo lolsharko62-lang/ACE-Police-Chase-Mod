@@ -1,4 +1,4 @@
-<img width="1024" height="1024" alt="logo_mod" src="https://github.com/user-attachments/assets/30736ce2-4c33-483d-bf4d-a1151771a232" />
+<img width="340" height="340" alt="logo_mod" src="https://github.com/user-attachments/assets/30736ce2-4c33-483d-bf4d-a1151771a232" />
 # 🚨 ACE Police Chase Mod (Assetto Corsa EVO Free Roam) 🚓💨
 
 🇫🇷 Mod multijoueur **Police Chase** (HUD temps réel) pour **Assetto Corsa EVO** Free Roam, créé par **Simon Brb**.  
