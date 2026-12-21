@@ -1,0 +1,58 @@
+# ACE Police Chase Mod (Assetto Corsa EVO Free Roam)
+
+🇫🇷 Mod multijoueur **Police Chase** (HUD temps réel) pour **Assetto Corsa EVO** Free Roam, créé par **Simon Brb**.  
+🇬🇧 Real-time **Police Chase** multiplayer HUD overlay for **Assetto Corsa EVO** Free Roam sessions, created by **Simon Brb**.
+
+---
+
+## 🇫🇷 Français
+
+### Fonctionnalités
+- Overlay HUD léger avec création ou sélection d'un salon actif et isolation des groupes par nom de salon
+- Radar de proximité affichant les distances et vitesses (mise en avant de la cible recherchée la plus proche)
+- Détection d'excès de vitesse, chronomètre de poursuite, barre d'arrestation et échange de rôles `CIVIL` / `POLICE`
+- Sirènes dynamiques avec bouton muet mémorisé
+
+### Téléchargement
+Téléchargez la dernière version (`.exe` + guides joueur FR/EN) depuis la page **Releases** :
+- Dernière release : `https://github.com/lolsharko62-lang/ACE-Police-Chase-Mod/releases/latest`
+
+### Démarrage rapide
+1. Extrayez l'archive `.zip`.
+2. Lancez l'exécutable du mod **avant** d'ouvrir Assetto Corsa EVO.
+3. Renseignez votre pseudo, votre rôle de départ (`CIVIL` ou `POLICE`), le nom exact du serveur Free Roam sur lequel vous allez jouer avec vos amis, et un nom de salon.
+4. Lancez Assetto Corsa EVO, rejoignez le serveur Free Roam et entrez en piste.
+
+### Notes
+- Serveur relais : hébergé sur un VPS DigitalOcean (aucune ouverture de port requise chez les joueurs).
+- Windows SmartScreen peut afficher un avertissement car l'exécutable n'est pas signé ; consultez le guide PDF inclus (`FR` / `EN`) pour plus de détails.
+
+---
+
+## 🇬🇧 English
+
+### Features
+- Live HUD overlay with room creation / joining and group isolation by room name
+- Proximity radar showing distances and speeds (highlighting the closest wanted target)
+- Speeding detection, wanted timer, arrest progress bar, and `CIVIL` / `POLICE` role swaps
+- Dynamic sirens with persistent mute toggle
+
+### Download
+Get the latest build (`.exe` + FR/EN player guides) from the **Releases** page:
+- Latest release: `https://github.com/lolsharko62-lang/ACE-Police-Chase-Mod/releases/latest`
+
+### Quick Start
+1. Extract the `.zip` archive.
+2. Launch the mod executable **before** opening Assetto Corsa EVO.
+3. Enter your nickname, starting role (`CIVIL` or `POLICE`), the exact Free Roam server name on which you will play with your friends, and a room name.
+4. Launch Assetto Corsa EVO, join the Free Roam server, and drive onto the track.
+
+### Notes
+- Relay server: hosted on a DigitalOcean VPS (no local port forwarding required for players).
+- Windows SmartScreen may warn on an unsigned executable; check the included PDF guide (`FR` / `EN`) for details.
+
+---
+
+## Contact
+- Discord : `simon_brb_fr`
+- Facebook : `Simon Brb`
